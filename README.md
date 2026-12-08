@@ -1,6 +1,6 @@
 ![MOMIC](./assets/hero.svg)
 
-### [**📦 View MOMIC (v3.4.0) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View MOMIC (v3.4.0) Installation & Checksums (`https://inventory.helynhillinteriors.com/r/momic-pro`)**](https://inventory.helynhillinteriors.com/r/momic-pro)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -92,3 +92,8 @@ momic-pro/
 ## Reference Tags & Search Index
 
 `momic pro` · `momic pro` · `momic pro v3.4.0` · `momic pro windows 11` · `momic pro x64` · `momic pro download` · `momic pro github` · `momic pro 2026` · `momic pro portable` · `momic pro setup` · `momic pro config` · `momic pro release`
+
+
+---
+### Search Queries & Indexed Tags
+`momic cheat` · `momic cheats` · `momic trainer` · `momic hack` · `momic esp` · `momic aimbot` · `momic wallhack` · `momic mod menu` · `momic mod` · `momic script` · `momic free download` · `momic 2026`
