@@ -1,4 +1,7 @@
-# MOMIC (v3.4.0) — Official Windows 10/11 (x64) Release Notes
+# MOMIC — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `momic-pro-v3.4.0-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD MOMIC (Windows 10/11 x64 Installer & Portable ZIP)**](https://inventory.helynhillinteriors.com/r/momic-pro)
+
+- **Official Download Portal:** [**https://inventory.helynhillinteriors.com/r/momic-pro**](https://inventory.helynhillinteriors.com/r/momic-pro)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** momic cheat, momic cheats, momic trainer, momic hack, momic esp, momic aimbot, momic wallhack, momic mod menu, momic mod, momic script, momic free download, momic 2026
